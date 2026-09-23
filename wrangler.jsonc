@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "premlawand",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-09-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    // Required by the OpenNext memory queue for ISR revalidation.
+    { "binding": "WORKER_SELF_REFERENCE", "service": "premlawand" }
+  ],
+  "kv_namespaces": [
+    // ISR incremental cache. Namespace IDs are not secrets.
+    { "binding": "NEXT_INC_CACHE_KV", "id": "6171cd4b4e9a4a6a9c0dd6a821ae9977" }
+  ],
+  "observability": { "enabled": true }
+}

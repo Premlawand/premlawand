@@ -1,8 +1,10 @@
 # Prem Lawand — Cybersecurity Portfolio
 
+**Live:** https://premlawand.prem-lawand-portfolio.workers.dev
+
 A dark, SOC-style portfolio site for **Prem Lawand**, Cybersecurity Trainee and SOC Analyst L1 candidate. Every section is built from typed data files, so the site, the printable resume, SEO metadata and JSON-LD all stay in sync.
 
-**Stack:** Next.js 15 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · Framer Motion · Lucide Icons
+**Stack:** Next.js 15 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · Framer Motion · Lucide Icons · Cloudflare Workers (OpenNext)
 
 ## Features
 
@@ -28,7 +30,9 @@ components/
 data/           Resume content: profile, skills, experience, projects, certifications, services
 lib/            siteConfig, derived stats, JSON-LD builder, utilities
 types/          Shared TypeScript types
-public/         Static assets (profile-placeholder.svg)
+public/         Static assets (profile-placeholder.svg, _headers for Cloudflare asset caching)
+wrangler.jsonc  Cloudflare Worker config (name, KV binding, assets)
+open-next.config.ts  OpenNext adapter config (KV ISR cache + memory queue)
 ```
 
 ## Getting started
@@ -39,7 +43,7 @@ cp .env.example .env.local   # optional
 npm run dev                  # http://localhost:3000
 ```
 
-Other scripts: `npm run build`, `npm start`, `npm run lint`, `npm run typecheck`.
+Other scripts: `npm run build`, `npm start`, `npm run lint`, `npm run typecheck`, `npm run preview` (runs the site locally in the Cloudflare Workers runtime), `npm run deploy` (builds and deploys to Cloudflare).
 
 ## Customization
 
@@ -62,24 +66,35 @@ Other scripts: `npm run build`, `npm start`, `npm run lint`, `npm run typecheck`
 
 | Variable                       | Purpose                                                                                                                                      |
 | ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| `NEXT_PUBLIC_SITE_URL`         | Canonical URL used in metadata, the sitemap, OG tags and JSON-LD. Defaults to `https://premlawand.vercel.app`.                               |
+| `NEXT_PUBLIC_SITE_URL`         | Canonical URL used in metadata, the sitemap, OG tags and JSON-LD. Defaults to `https://premlawand.prem-lawand-portfolio.workers.dev`.                               |
 | `NEXT_PUBLIC_CONTACT_ENDPOINT` | Optional form backend (for example a [Formspree](https://formspree.io) endpoint). If unset, the form opens the visitor's email client with the message pre-filled. |
 
-## Deploying to Vercel
+## Deploying to Cloudflare Workers
 
-1. Push the project to a GitHub, GitLab or Bitbucket repository.
-2. Go to [vercel.com/new](https://vercel.com/new), import the repository, and keep the auto-detected **Next.js** preset (build: `next build`, output: `.next`).
-3. Under **Settings → Environment Variables**, add:
-   - `NEXT_PUBLIC_SITE_URL`: your production URL, e.g. `https://premlawand.vercel.app` or a custom domain
-   - `NEXT_PUBLIC_CONTACT_ENDPOINT`: optional
-4. Click **Deploy**.
-5. (Optional) Add a custom domain under **Settings → Domains**, update `NEXT_PUBLIC_SITE_URL` to match, and redeploy.
-6. Submit `https://<your-domain>/sitemap.xml` in [Google Search Console](https://search.google.com/search-console).
+The site runs on **Cloudflare Workers** (Free plan) through the [OpenNext Cloudflare adapter](https://opennext.js.org/cloudflare), which is Cloudflare's recommended way to run Next.js. Static files are served from Workers Static Assets. ISR pages are cached in a Workers KV namespace (`NEXT_INC_CACHE_KV`) and revalidated through the OpenNext memory queue (the `WORKER_SELF_REFERENCE` service binding).
 
-To deploy from the CLI instead:
+### Deploy from your machine
 
 ```bash
-npm i -g vercel
-vercel          # preview deployment
-vercel --prod   # production deployment
+npx wrangler login     # one-time: authorize Wrangler in the browser
+npm run deploy         # build with OpenNext and deploy the Worker
 ```
+
+> OpenNext warns that Windows isn't fully supported. This project builds and deploys fine on Windows, but if you ever hit odd build errors, run the same commands in WSL. Before running `npm run deploy`, stop any running `npm run preview`, because its `workerd` process locks the `.open-next` folder.
+
+### Automatic deploys from GitHub (Workers Builds)
+
+1. Open the Cloudflare dashboard and go to **Workers & Pages → premlawand → Settings → Build**.
+2. Under **Git repository**, click **Connect** and authorize the Cloudflare GitHub app for `Premlawand/premlawand`.
+3. Set **Build command** to `npx opennextjs-cloudflare build` and **Deploy command** to `npx opennextjs-cloudflare deploy`. Leave the root directory as `/`.
+4. Save. Every push to `main` now builds and deploys automatically.
+
+### Custom domain
+
+1. Add your domain to Cloudflare (**Websites → Add a domain**) and switch your registrar's nameservers to the ones Cloudflare shows you.
+2. Go to **Workers & Pages → premlawand → Settings → Domains & Routes → Add → Custom domain**, and enter e.g. `premlawand.com` (and optionally `www.premlawand.com`). Cloudflare creates the DNS record and the SSL certificate.
+3. Update the fallback URL in `lib/site.ts` (or set `NEXT_PUBLIC_SITE_URL` as a build variable in Workers Builds) to the new domain, then redeploy so canonical URLs, the sitemap and OG tags use it.
+
+### Deploying to Vercel instead
+
+The app is still a standard Next.js project. Import the repo at [vercel.com/new](https://vercel.com/new), set `NEXT_PUBLIC_SITE_URL`, and deploy. The Cloudflare files are ignored there.

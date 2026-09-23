@@ -1,6 +1,6 @@
 import { profile } from "@/data/profile";
 
-const rawUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://premlawand.vercel.app";
+const rawUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://premlawand.prem-lawand-portfolio.workers.dev";
 
 export const siteConfig = {
   url: rawUrl.replace(/\/$/, ""),
