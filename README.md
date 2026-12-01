@@ -92,7 +92,7 @@
 
 <img src="https://raw.githubusercontent.com/Premlawand/profile-assets/output/numbers-pink.svg" width="100%" alt="The numbers" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Premlawand&bg_color=0d0816&color=ff79c6&line=ff79c6&point=ffffff&area=true&area_color=bd93f9&title_color=ff79c6&hide_border=true&custom_title=Prem%27s%20Contribution%20Graph" width="100%" alt="Contribution graph" />
+<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/output/activity-pink.svg" width="100%" alt="Contribution activity" />
 
 </div>
 
