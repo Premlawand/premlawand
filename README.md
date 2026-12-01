@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/banner-synthwave.svg" width="100%" alt="Prem Lawand — Cybersecurity Trainee · SOC Analyst L1" />
+<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/banner-synthwave.svg?v=2" width="100%" alt="Prem Lawand — Cybersecurity Trainee · SOC Analyst L1" />
 
 <h2>Hey there, I'm Prem 👋</h2>
 
@@ -30,7 +30,7 @@
 
 </td>
 <td width="32%" align="center" valign="middle">
-<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/avatar-pink.png" width="220" alt="avatar" />
+<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/avatar-pink.png?v=2" width="220" alt="avatar" />
 </td>
 </tr>
 </table>
