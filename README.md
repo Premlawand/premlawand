@@ -103,12 +103,12 @@ drwxr-xr-x  NMD Pvt. Ltd.              Cybersecurity Training (in progress)
 
 ---
 
-<div align="center">
-
 ```console
 $ exit
 logout — see you in the next commit 🛡️
 ```
+
+<div align="center">
 
 <sub>Portfolio site source and deploy notes: <a href="docs/PORTFOLIO.md">docs/PORTFOLIO.md</a></sub>
 
