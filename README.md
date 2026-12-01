@@ -1,100 +1,105 @@
-# Prem Lawand — Cybersecurity Portfolio
+<div align="center">
 
-**Live:** https://premlawand.prem-lawand-portfolio.workers.dev
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00c9a7&height=180&section=header&text=Prem%20Lawand&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Cybersecurity%20Trainee%20%7C%20SOC%20Analyst%20L1&descAlignY=58&descSize=18" width="100%" />
 
-A dark, SOC-style portfolio site for **Prem Lawand**, Cybersecurity Trainee and SOC Analyst L1 candidate. Every section is built from typed data files, so the site, the printable resume, SEO metadata and JSON-LD all stay in sync.
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00C9A7&center=true&vCenter=true&width=600&lines=SOC+Analyst+L1+%F0%9F%9B%A1%EF%B8%8F;Threat+Detection+%26+IOC+Analysis+%F0%9F%94%8D;Network+Security+%F0%9F%8C%90;Incident+Response+%E2%9A%A1" alt="Typing SVG" /></a>
 
-**Stack:** Next.js 15 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · Framer Motion · Lucide Icons · Cloudflare Workers (OpenNext)
+<p>
+  <a href="https://premlawand.prem-lawand-portfolio.workers.dev"><img src="https://img.shields.io/badge/Portfolio-00C9A7?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/premlawand"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:premlawand@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Premlawand&style=for-the-badge&color=00c9a7&label=PROFILE+VIEWS" />
+</p>
 
-## Features
+</div>
 
-- **Sections:** Hero (animated SOC backdrop and terminal card), live stats, About, Skills (filterable, with proficiency meters), Experience timeline with learning roadmap, Labs & Projects (Problem → Solution → Impact → Outcomes), Certifications, Services and Contact.
-- **Printable resume** at `/resume`, generated from the same data. "Download PDF" opens the browser's Save-as-PDF dialog with A4 print styles.
-- **SEO:** Metadata API, Open Graph and Twitter cards, a dynamic OG image (`/opengraph-image`), JSON-LD (`Person`, `WebSite`, `ProfilePage`), `sitemap.xml`, `robots.txt` and a web manifest.
-- **Performance:** fully static output (rebuilt daily via ISR so the "months of experience" figure stays current), `LazyMotion` to keep the animation bundle small, and a CSS-only hero background. The hero content has no JS-gated animation, so LCP isn't held back.
-- **Accessibility:** skip link, semantic landmarks, visible focus rings, `aria-*` on interactive controls, respects `prefers-reduced-motion`, and WCAG AA text contrast.
-- **Security headers:** HSTS, `X-Frame-Options`, `nosniff`, `Referrer-Policy` and `Permissions-Policy`.
+## 🛡️ About Me
 
-Lighthouse on a local production build: **Accessibility, Best Practices and SEO score 100** on both mobile and desktop. **Performance scores 100 on desktop and 94–95 on mobile** under Lighthouse's simulated slow-4G throttling.
-
-## Project structure
-
-```
-app/            Routes: page, /resume, sitemap, robots, manifest, OG image, icon, 404
-components/
-  layout/       Navbar, Footer
-  sections/     Hero, About, Skills, Experience, Projects, Certifications, Stats, Services, Contact
-  ui/           Section, SectionHeading, Reveal, Counter, ProfileAvatar, BrandIcons, JsonLd, PrintButton
-  effects/      CyberBackground
-  providers/    MotionProvider
-data/           Resume content: profile, skills, experience, projects, certifications, services
-lib/            siteConfig, derived stats, JSON-LD builder, utilities
-types/          Shared TypeScript types
-public/         Static assets (profile-placeholder.svg, _headers for Cloudflare asset caching)
-wrangler.jsonc  Cloudflare Worker config (name, KV binding, assets)
-open-next.config.ts  OpenNext adapter config (KV ISR cache + memory queue)
+```yaml
+name:      Prem Lawand
+role:      Cybersecurity Trainee | SOC Analyst L1
+location:  Pune, Maharashtra, India
+education: B.E. Computer Science @ SPPU (2022 – 2026)
+currently: SOC-focused training @ NMD Pvt. Ltd.
+focus:     [Security Monitoring, Threat Detection, Network Security, Incident Response]
+status:    Open to SOC Analyst L1 / Cybersecurity Analyst roles
 ```
 
-## Getting started
+- 🔍 Monitoring, triaging and investigating security events with SIEM, log and IOC analysis
+- 🌐 Packet analysis in **Wireshark** and network design in **Cisco Packet Tracer**
+- 🐧 Linux system security, reconnaissance and vulnerability assessment
+- 🎯 Growing toward threat hunting, detection engineering and advanced incident response
 
-```bash
-npm install
-cp .env.example .env.local   # optional
-npm run dev                  # http://localhost:3000
-```
+## 🧰 Tech Stack & Tools
 
-Other scripts: `npm run build`, `npm start`, `npm run lint`, `npm run typecheck`, `npm run preview` (runs the site locally in the Cloudflare Workers runtime), `npm run deploy` (builds and deploys to Cloudflare).
+<div align="center">
 
-## Customization
+<img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,bash,powershell,py,aws,cloudflare&perline=8" /><br/><br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,ts,react,nextjs,tailwind&perline=8" />
 
-| What                  | Where                                                                                        |
-| --------------------- | -------------------------------------------------------------------------------------------- |
-| Name, bio, contact    | `data/profile.ts`                                                                            |
-| GitHub link           | Uncomment `github` in `data/profile.ts`. The icon and contact card appear automatically.     |
-| Skills & proficiency  | `data/skills.ts` (`3` = hands-on, `2` = working, `1` = foundational)                        |
-| Experience / timeline | `data/experience.ts`                                                                         |
-| Projects              | `data/projects.ts`                                                                           |
-| Certifications        | `data/certifications.ts`                                                                     |
-| Services              | `data/services.ts`                                                                           |
-| Colors                | `@theme` tokens in `app/globals.css`                                                         |
+<br/><br/>
 
-**Profile photo:** add a square headshot (for example `public/profile.jpg`, at least 400×400), then in `components/ui/ProfileAvatar.tsx` change `src` to `"/profile.jpg"` and remove `unoptimized`.
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=gnubash&logoColor=white)
+![OSINT](https://img.shields.io/badge/OSINT-2E3440?style=for-the-badge&logo=searxng&logoColor=white)
+![SIEM](https://img.shields.io/badge/SIEM-FF6F00?style=for-the-badge&logo=elastic&logoColor=white)
+![EDR/XDR](https://img.shields.io/badge/EDR%20%2F%20XDR-6C3483?style=for-the-badge&logo=crowdstrike&logoColor=white)
+![IDS/IPS](https://img.shields.io/badge/IDS%20%2F%20IPS-C0392B?style=for-the-badge&logo=snort&logoColor=white)
 
-**Statistics** are derived from the data files (`lib/stats.ts`), so adding a project or certification updates the counters automatically.
+</div>
 
-## Environment variables
+## 🏆 Certifications
 
-| Variable                       | Purpose                                                                                                                                      |
-| ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| `NEXT_PUBLIC_SITE_URL`         | Canonical URL used in metadata, the sitemap, OG tags and JSON-LD. Defaults to `https://premlawand.prem-lawand-portfolio.workers.dev`.                               |
-| `NEXT_PUBLIC_CONTACT_ENDPOINT` | Optional form backend (for example a [Formspree](https://formspree.io) endpoint). If unset, the form opens the visitor's email client with the message pre-filled. |
+| Certification | Issuer |
+| --- | --- |
+| 🛡️ Ethical Hacker | Cisco Networking Academy |
+| 🔐 Introduction to Cybersecurity | Cisco Networking Academy |
+| 🤖 Generative AI for Cyber Security Professionals | Udemy |
+| 🎓 Cybersecurity + AI Program (6-month Trainee Internship) | CyberSecXperts |
+| 📘 Cybersecurity Training — Cybersecurity Trainee | NMD Pvt. Ltd. |
 
-## Deploying to Cloudflare Workers
+## 🧪 Featured Labs & Projects
 
-The site runs on **Cloudflare Workers** (Free plan) through the [OpenNext Cloudflare adapter](https://opennext.js.org/cloudflare), which is Cloudflare's recommended way to run Next.js. Static files are served from Workers Static Assets. ISR pages are cached in a Workers KV namespace (`NEXT_INC_CACHE_KV`) and revalidated through the OpenNext memory queue (the `WORKER_SELF_REFERENCE` service binding).
+- **SOC Security Monitoring & Threat Detection Lab** — alert triage, IOC extraction, playbooks, escalation
+- **Network Security Analysis & Threat Investigation Lab** — Wireshark PCAP analysis, anomalous DNS/HTTP detection
+- **[ResortNet Hotel Network Design](https://github.com/Premlawand/resortnet-hotel-network-design)** — multi-floor Cisco Packet Tracer design with VLAN segmentation and wireless APs
+- **[Cybersecurity Portfolio](https://premlawand.prem-lawand-portfolio.workers.dev)** — Next.js 15 + TypeScript site on Cloudflare Workers
 
-### Deploy from your machine
+## 📊 GitHub Stats
 
-```bash
-npx wrangler login     # one-time: authorize Wrangler in the browser
-npm run deploy         # build with OpenNext and deploy the Worker
-```
+<div align="center">
 
-> OpenNext warns that Windows isn't fully supported. This project builds and deploys fine on Windows, but if you ever hit odd build errors, run the same commands in WSL. Before running `npm run deploy`, stop any running `npm run preview`, because its `workerd` process locks the `.open-next` folder.
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Premlawand&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Premlawand&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
-### Automatic deploys from GitHub (Workers Builds)
+<img src="https://streak-stats.demolab.com?user=Premlawand&theme=tokyonight&hide_border=true" />
 
-1. Open the Cloudflare dashboard and go to **Workers & Pages → premlawand → Settings → Build**.
-2. Under **Git repository**, click **Connect** and authorize the Cloudflare GitHub app for `Premlawand/premlawand`.
-3. Set **Build command** to `npx opennextjs-cloudflare build` and **Deploy command** to `npx opennextjs-cloudflare deploy`. Leave the root directory as `/`.
-4. Save. Every push to `main` now builds and deploys automatically.
+<img src="https://github-profile-trophy.vercel.app/?username=Premlawand&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" />
 
-### Custom domain
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Premlawand&theme=tokyo-night&hide_border=true&area=true" />
 
-1. Add your domain to Cloudflare (**Websites → Add a domain**) and switch your registrar's nameservers to the ones Cloudflare shows you.
-2. Go to **Workers & Pages → premlawand → Settings → Domains & Routes → Add → Custom domain**, and enter e.g. `premlawand.com` (and optionally `www.premlawand.com`). Cloudflare creates the DNS record and the SSL certificate.
-3. Update the fallback URL in `lib/site.ts` (or set `NEXT_PUBLIC_SITE_URL` as a build variable in Workers Builds) to the new domain, then redeploy so canonical URLs, the sitemap and OG tags use it.
+</div>
 
-### Deploying to Vercel instead
+## 🐍 Contribution Snake
 
-The app is still a standard Next.js project. Import the repo at [vercel.com/new](https://vercel.com/new), set `NEXT_PUBLIC_SITE_URL`, and deploy. The Cloudflare files are ignored there.
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Premlawand/profile-assets/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Premlawand/profile-assets/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Premlawand/profile-assets/output/github-snake.svg" />
+</picture>
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9a7,50:203a43,100:0f2027&height=110&section=footer" width="100%" />
+
+</div>
+
+---
+
+<sub>🛠️ Portfolio site source and deploy notes: [docs/PORTFOLIO.md](docs/PORTFOLIO.md)</sub>
