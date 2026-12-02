@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/hero.svg?v=1" width="100%" alt="Prem Lawand — Cybersecurity Trainee · SOC Analyst L1" />
+<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/hero.svg?v=2" width="100%" alt="Prem Lawand — Cybersecurity Trainee · SOC Analyst L1" />
 
 <h2>Hey there, I'm Prem 👋</h2>
 
