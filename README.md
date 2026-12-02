@@ -16,24 +16,9 @@
 
 <h2 align="center">🧑‍💻 About Me</h2>
 
-<table>
-<tr>
-<td width="68%" valign="middle">
-
-- 🛡️ **Cybersecurity Trainee** focused on security operations, network defense and threat detection
-- 🔍 Currently in SOC-focused training at **NMD Pvt. Ltd., Pune**: SIEM, log & IOC analysis, incident response
-- 🎓 Completed a **6-month Cybersecurity Trainee Internship** with **CyberSecXperts**
-- 🌐 Hands-on with **Wireshark** packet analysis, **Nmap** recon and **Cisco Packet Tracer** network design
-- 📚 B.E. Computer Science @ **SPPU** (2022 – 2026)
-- 🎯 Goal: grow from **SOC L1** into threat hunting and detection engineering
-- 💜 Open to **SOC Analyst L1 / Cybersecurity Analyst** roles
-
-</td>
-<td width="32%" align="center" valign="middle">
-<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/avatar-pink.png?v=2" width="220" alt="avatar" />
-</td>
-</tr>
-</table>
+<div align="center">
+<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/about-pink.svg?v=3" width="100%" alt="About me: Cybersecurity Trainee focused on SOC, network defense and threat detection" />
+</div>
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
@@ -57,28 +42,16 @@
 <h2 align="center">🏆 Certifications</h2>
 
 <div align="center">
-
-| | Certification | Issuer |
-| :-: | :-- | :-- |
-| 🛡️ | **Ethical Hacker** | Cisco Networking Academy |
-| 🔐 | **Introduction to Cybersecurity** | Cisco Networking Academy |
-| 🤖 | **Generative AI for Cyber Security Professionals** | Udemy |
-| 🎓 | **Cybersecurity + AI Program** (6-month Trainee Internship) | CyberSecXperts |
-| 📘 | **Cybersecurity Training** (in progress) | NMD Pvt. Ltd. |
-
+<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/certs-pink.svg?v=3" width="100%" alt="Certifications: Cisco Ethical Hacker, Cisco Introduction to Cybersecurity, Udemy Generative AI for Cyber Security, NMD Cybersecurity Training" />
 </div>
 
 <h2 align="center">🧪 Featured Labs & Projects</h2>
 
 <div align="center">
-
-| Project | What it covers |
-| :-- | :-- |
-| 🔎 **SOC Security Monitoring & Threat Detection Lab** | Alert triage, IOC extraction, IR playbooks, escalation |
-| 🌐 **Network Threat Investigation Lab** | Wireshark PCAP analysis, anomalous DNS / HTTP / port activity |
-| 🏨 **[ResortNet Hotel Network Design](https://github.com/Premlawand/resortnet-hotel-network-design)** | Multi-floor Packet Tracer design, VLAN segmentation, wireless APs |
-| 💻 **[Cybersecurity Portfolio](https://premlawand.prem-lawand-portfolio.workers.dev)** | Next.js 15 + TypeScript site on Cloudflare Workers |
-
+<a href="https://premlawand.prem-lawand-portfolio.workers.dev/#projects"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-soc-lab.svg?v=3" width="49%" alt="SOC Monitoring & Threat Detection Lab" /></a>
+<a href="https://premlawand.prem-lawand-portfolio.workers.dev/#projects"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-net-lab.svg?v=3" width="49%" alt="Network Threat Investigation Lab" /></a>
+<a href="https://github.com/Premlawand/resortnet-hotel-network-design"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-resortnet.svg?v=3" width="49%" alt="ResortNet Hotel Network Design" /></a>
+<a href="https://premlawand.prem-lawand-portfolio.workers.dev"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-portfolio.svg?v=3" width="49%" alt="Cybersecurity Portfolio" /></a>
 </div>
 
 <h2 align="center">📊 GitHub Analytics</h2>
