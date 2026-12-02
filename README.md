@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/banner-synthwave.svg?v=2" width="100%" alt="Prem Lawand — Cybersecurity Trainee · SOC Analyst L1" />
+<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/banner-synthwave.svg?v=4" width="100%" alt="Prem Lawand — Cybersecurity Trainee · SOC Analyst L1" />
 
 <h2>Hey there, I'm Prem 👋</h2>
 
@@ -17,7 +17,7 @@
 <h2 align="center">🧑‍💻 About Me</h2>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/about-pink.svg?v=3" width="100%" alt="About me: Cybersecurity Trainee focused on SOC, network defense and threat detection" />
+<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/about-pink.svg?v=4" width="100%" alt="About me: Cybersecurity Trainee focused on SOC, network defense and threat detection" />
 </div>
 
 <h2 align="center">🛠️ Tech Stack</h2>
