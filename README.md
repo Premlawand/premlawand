@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/hero.svg?v=2" width="100%" alt="Prem Lawand — Cybersecurity Trainee · SOC Analyst L1" />
+<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/hero.svg?v=5" width="100%" alt="Prem Lawand — Cybersecurity Trainee · SOC Analyst L1" />
 
 <h2>Hey there, I'm Prem 👋</h2>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=FF79C6&center=true&vCenter=true&width=640&lines=SOC+Analyst+L1+%F0%9F%9B%A1%EF%B8%8F;Threat+Detection+%26+IOC+Analysis+%F0%9F%94%8D;Network+Security+Enthusiast+%F0%9F%8C%90;Blue+Team+in+the+making+%F0%9F%92%9C" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=26&duration=2800&pause=900&color=FF79C6&center=true&vCenter=true&width=640&lines=SOC+Analyst+L1+%F0%9F%9B%A1%EF%B8%8F;Threat+Detection+%26+IOC+Analysis+%F0%9F%94%8D;Network+Security+Enthusiast+%F0%9F%8C%90;Blue+Team+in+the+making+%F0%9F%92%9C" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -17,7 +17,7 @@
 <h2 align="center">🧑‍💻 About Me</h2>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/about-pink.svg?v=4" width="100%" alt="About me: Cybersecurity Trainee focused on SOC, network defense and threat detection" />
+<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/about-pink.svg?v=5" width="100%" alt="About me: Cybersecurity Trainee focused on SOC, network defense and threat detection" />
 </div>
 
 <h2 align="center">🛠️ Tech Stack</h2>
@@ -42,16 +42,16 @@
 <h2 align="center">🏆 Certifications</h2>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/certs-pink.svg?v=3" width="100%" alt="Certifications: Cisco Ethical Hacker, Cisco Introduction to Cybersecurity, Udemy Generative AI for Cyber Security, NMD Cybersecurity Training" />
+<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/certs-pink.svg?v=5" width="100%" alt="Certifications: Cisco Ethical Hacker, Cisco Introduction to Cybersecurity, Udemy Generative AI for Cyber Security, NMD Cybersecurity Training" />
 </div>
 
 <h2 align="center">🧪 Featured Labs & Projects</h2>
 
 <div align="center">
-<a href="https://premlawand.prem-lawand-portfolio.workers.dev/#projects"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-soc-lab.svg?v=3" width="49%" alt="SOC Monitoring & Threat Detection Lab" /></a>
-<a href="https://premlawand.prem-lawand-portfolio.workers.dev/#projects"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-net-lab.svg?v=3" width="49%" alt="Network Threat Investigation Lab" /></a>
-<a href="https://github.com/Premlawand/resortnet-hotel-network-design"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-resortnet.svg?v=3" width="49%" alt="ResortNet Hotel Network Design" /></a>
-<a href="https://premlawand.prem-lawand-portfolio.workers.dev"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-portfolio.svg?v=3" width="49%" alt="Cybersecurity Portfolio" /></a>
+<a href="https://premlawand.prem-lawand-portfolio.workers.dev/#projects"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-soc-lab.svg?v=5" width="49%" alt="SOC Monitoring & Threat Detection Lab" /></a>
+<a href="https://premlawand.prem-lawand-portfolio.workers.dev/#projects"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-net-lab.svg?v=5" width="49%" alt="Network Threat Investigation Lab" /></a>
+<a href="https://github.com/Premlawand/resortnet-hotel-network-design"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-resortnet.svg?v=5" width="49%" alt="ResortNet Hotel Network Design" /></a>
+<a href="https://premlawand.prem-lawand-portfolio.workers.dev"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-portfolio.svg?v=5" width="49%" alt="Cybersecurity Portfolio" /></a>
 </div>
 
 <h2 align="center">📊 GitHub Analytics</h2>
@@ -60,12 +60,12 @@
 
 <img src="https://streak-stats.demolab.com?user=Premlawand&background=0D0816&border=3B2550&stroke=3B2550&ring=FF79C6&fire=FF79C6&currStreakNum=FFFFFF&sideNums=FF79C6&currStreakLabel=FF79C6&sideLabels=FFFFFF&dates=BD93F9&hide_border=true" width="100%" alt="Streak stats" />
 
-<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/output/skill-radar-pink.svg" width="49%" alt="Skill radar" />
-<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/output/lang-radar-pink.svg" width="49%" alt="Language mix" />
+<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/output/skill-radar-pink.svg?v=2" width="49%" alt="Skill radar" />
+<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/output/lang-radar-pink.svg?v=2" width="49%" alt="Language mix" />
 
-<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/output/numbers-pink.svg" width="100%" alt="The numbers" />
+<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/output/numbers-pink.svg?v=2" width="100%" alt="The numbers" />
 
-<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/output/activity-pink.svg" width="100%" alt="Contribution activity" />
+<img src="https://raw.githubusercontent.com/Premlawand/profile-assets/output/activity-pink.svg?v=2" width="100%" alt="Contribution activity" />
 
 </div>
 
