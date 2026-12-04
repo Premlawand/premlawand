@@ -54,6 +54,23 @@
 <a href="https://premlawand.prem-lawand-portfolio.workers.dev"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-portfolio.svg?v=5" width="49%" alt="Cybersecurity Portfolio" /></a>
 </div>
 
+<h2 align="center">🛡️ Open-Source Security Tools</h2>
+
+<p align="center"><sub>10 dependency-free Python tools for SOC, DFIR and network defense &middot; tested in CI &middot; MITRE ATT&amp;CK mapped</sub></p>
+
+<div align="center">
+<a href="https://github.com/Premlawand/phish-inspector"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-tool-phish-inspector.svg?v=1" width="49%" alt="phish-inspector" /></a>
+<a href="https://github.com/Premlawand/pcap-hunter"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-tool-pcap-hunter.svg?v=1" width="49%" alt="pcap-hunter" /></a>
+<a href="https://github.com/Premlawand/win-event-triage"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-tool-win-event-triage.svg?v=1" width="49%" alt="win-event-triage" /></a>
+<a href="https://github.com/Premlawand/log-sentinel"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-tool-log-sentinel.svg?v=1" width="49%" alt="log-sentinel" /></a>
+<a href="https://github.com/Premlawand/fw-rule-auditor"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-tool-fw-rule-auditor.svg?v=1" width="49%" alt="fw-rule-auditor" /></a>
+<a href="https://github.com/Premlawand/incident-report-kit"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-tool-incident-report-kit.svg?v=1" width="49%" alt="incident-report-kit" /></a>
+<a href="https://github.com/Premlawand/ioc-extractor"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-tool-ioc-extractor.svg?v=1" width="49%" alt="ioc-extractor" /></a>
+<a href="https://github.com/Premlawand/tls-cert-watch"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-tool-tls-cert-watch.svg?v=1" width="49%" alt="tls-cert-watch" /></a>
+<a href="https://github.com/Premlawand/sec-headers-check"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-tool-sec-headers-check.svg?v=1" width="49%" alt="sec-headers-check" /></a>
+<a href="https://github.com/Premlawand/vlsm-planner"><img src="https://raw.githubusercontent.com/Premlawand/profile-assets/main/assets/project-tool-vlsm-planner.svg?v=1" width="49%" alt="vlsm-planner" /></a>
+</div>
+
 <h2 align="center">📊 GitHub Analytics</h2>
 
 <div align="center">
